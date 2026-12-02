@@ -19,8 +19,8 @@ const homeFaq = [
 ]
 
 const packages = [
-  { tag: 'Suojaa pinnat', name: 'Kylpyhuoneen nanopinnoitus', text: 'Näkymätön, vettä hylkivä suoja, jonka ansiosta kalkki ja lika tarttuvat heikommin.', items: ['Pintojen esipuhdistus', 'Suihkulasien nanopinnoitus', 'Laattojen ja hanojen pinnoitus', 'Kirjalliset hoito-ohjeet'] },
-  { tag: 'Suosituin', name: 'Siivous + nanopinnoitus + suihkusuodatin', featured: true, text: 'Koko kylpyhuoneen perusteellinen siivous, kestävä nanosuojaus ja kalkkia poistava suihkusuodatin. Paras lopputulos ja helpoin arki.', items: ['Kalkinpoisto ja syväpuhdistus koko tilasta', 'Saumat, lattiakaivo, WC ja kalusteet', 'Nanopinnoitus soveltuville pinnoille', 'Kalkkia poistava suihkusuodatin asennettuna', 'Kirjalliset hoito-ohjeet'] },
+  { tag: 'Perusteellinen hoito', name: 'Kylpyhuoneen syväpuhdistus ja nanopinnoitus', text: 'Koko kylpyhuone puhdistetaan perusteellisesti ja pinnat suojataan nanopinnoitteella, jonka ansiosta kalkki ja lika tarttuvat heikommin.', items: ['Kalkinpoisto ja syväpuhdistus koko tilasta', 'Saumat, lattiakaivo, WC ja kalusteet', 'Nanopinnoitus soveltuville pinnoille', 'Kirjalliset hoito-ohjeet'] },
+  { tag: 'Suosituin', name: 'Syväpuhdistus, nanopinnoitus ja kalkinsuodatin', featured: true, text: 'Sama perusteellinen syväpuhdistus ja nanosuojaus – lisäksi suihkuun asennetaan kalkinsuodatin, joka vähentää uuden kalkin kertymistä. Paras lopputulos ja helpoin arki.', items: ['Kalkinpoisto ja syväpuhdistus koko tilasta', 'Saumat, lattiakaivo, WC ja kalusteet', 'Nanopinnoitus soveltuville pinnoille', 'Kalkinsuodatin asennettuna suihkuun', 'Kirjalliset hoito-ohjeet'] },
 ]
 
 function home() {
@@ -140,6 +140,7 @@ function home() {
         <ul>${p.items.map((it) => `<li>${icon.check}${it}</li>`).join('')}</ul>
       </article>`).join('')}
     </div>
+    <p class="package-extra reveal">${icon.check}<span><strong>Lisäpalvelu:</strong> silikonisaumojen vaihto onnistuu molempien pakettien yhteydessä. Valitse se tarjouslomakkeesta.</span></p>
   </div>
 </section>
 ${processBlock()}
@@ -446,7 +447,7 @@ function quote() {
       <nav class="crumbs" aria-label="Murupolku"><ol><li><a href="/">Etusivu</a></li><li aria-current="page">Tarjouspyyntö</li></ol></nav>
       <p class="eyebrow eyebrow-light hero-in" style="--d:60ms">Maksuton &amp; sitoumukseton</p>
       <h1 id="page-title" class="hero-in" style="--d:140ms">Pyydä tarjous – <em>vie noin minuutin</em></h1>
-      <p class="hero-lead hero-in" style="--d:240ms">Kerro lyhyesti kylpyhuoneestasi. Valitse kylpyhuoneen nanopinnoitus tai kokonaispaketti (siivous, nanopinnoitus ja kalkkia poistava suihkusuodatin), niin lähetämme selkeän, kiinteän hinta-arvion.</p>
+      <p class="hero-lead hero-in" style="--d:240ms">Kerro lyhyesti kylpyhuoneestasi. Valitse kylpyhuoneen syväpuhdistus ja nanopinnoitus – halutessasi myös kalkinsuodattimen kanssa. Lisäksi voit tilata silikonisaumojen vaihdon, niin lähetämme selkeän, kiinteän hinta-arvion.</p>
       <ol class="mini-steps hero-in" style="--d:340ms">
         <li><span>1</span>Täytä lomake ja liitä kuva</li>
         <li><span>2</span>Saat kiinteän hinta-arvion</li>
