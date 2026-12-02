@@ -227,19 +227,19 @@ export const BA = {
     before: 'suihkulasi-ennen',
     after: 'suihkulasi-jalkeen',
     caption: 'Suihkulasi: kalkinpoisto ja nanopinnoitus',
-    alt: { before: 'kalkkikerroksen sumentama suihkulasi', after: 'kirkas, kalkiton suihkulasi kalkinpoiston ja nanopinnoituksen jälkeen' },
+    alt: { before: 'kalkkitahrojen samentama suihkulasi', after: 'kirkas, kalkiton suihkulasi kalkinpoiston ja nanopinnoituksen jälkeen' },
   },
   grout: {
     before: 'saumat-ennen',
     after: 'saumat-jalkeen',
     caption: 'Laattasaumat: perusteellinen puhdistus',
-    alt: { before: 'tummuneet ja likaiset kylpyhuoneen laattasaumat', after: 'vaaleat, puhtaat laattasaumat kylpyhuoneen puhdistuksen jälkeen' },
+    alt: { before: 'harmaantuneet kylpyhuoneen laattasaumat', after: 'vaaleat, puhtaat laattasaumat kylpyhuoneen puhdistuksen jälkeen' },
   },
   tap: {
     before: 'hana-ennen',
     after: 'hana-jalkeen',
     caption: 'Hana ja allas: vesikiven poisto',
-    alt: { before: 'paksun kalkkikerroksen peittämä pesualtaan hana', after: 'kiiltävä kromihana ja puhdas pesuallas kalkinpoiston jälkeen' },
+    alt: { before: 'kalkkitahrainen pesualtaan hana', after: 'kiiltävä kromihana ja puhdas pesuallas kalkinpoiston jälkeen' },
   },
 }
 
@@ -339,8 +339,8 @@ export function trustStrip() {
 
 // ── tarjouslomake (Netlify Forms) ───────────────────────────
 export const SERVICE_OPTIONS = [
-  ['nanopinnoitus', 'Kylpyhuoneen nanopinnoitus', '', 'Vettä hylkivä suoja suihkulaseille, laatoille ja hanoille'],
-  ['kokonaispaketti', 'Siivous + nanopinnoitus + suihkusuodatin', 'Suosituin', 'Perusteellinen puhdistus, nanopinnoitus ja kalkkia poistava suihkusuodatin'],
+  ['nanopinnoitus', 'Kylpyhuoneen syväpuhdistus ja nanopinnoitus', '', 'Perusteellinen puhdistus ja vettä hylkivä nanosuoja'],
+  ['kokonaispaketti', 'Syväpuhdistus, nanopinnoitus ja kalkinsuodatin', 'Suosituin', 'Edellisen lisäksi suihkuun asennettava kalkinsuodatin'],
 ]
 
 export function quoteForm({ selected = 'kokonaispaketti' } = {}) {
@@ -354,6 +354,7 @@ export function quoteForm({ selected = 'kokonaispaketti' } = {}) {
     <div class="chip-row chip-options">
       ${SERVICE_OPTIONS.map(([v, l, badge, desc]) => `<label class="chip"><input type="radio" name="palvelu" value="${l}" required${v === selected ? ' checked' : ''}><span><b>${l}${badge ? ` <em>${badge}</em>` : ''}</b><small>${desc}</small></span></label>`).join('')}
     </div>
+    <label class="chip chip-extra"><input type="checkbox" name="lisapalvelu" value="Silikonisaumojen vaihto"><span><b>+ Silikonisaumojen vaihto</b><small>Lisäpalvelu kumpaan tahansa pakettiin</small></span></label>
   </fieldset>
   <div class="form-row">
     <div class="field"><label for="f-nimi">Nimi <span aria-hidden="true">*</span></label><input id="f-nimi" name="nimi" type="text" autocomplete="name" required placeholder="Etunimi Sukunimi"></div>
